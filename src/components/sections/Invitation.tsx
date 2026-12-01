@@ -59,7 +59,10 @@ export function Invitation() {
                 <img src={floral} alt="" width={520} height={181} loading="lazy" className="mx-auto mt-6 h-auto w-64 sm:w-72" />
               )}
 
-              <p className="mt-8 text-balance font-display text-[clamp(1.5rem,1.25rem+1vw,2rem)] font-medium leading-tight text-gold-muted">{invitationCard.hosts}</p>
+              {/* sized off the card width so both parents stay on one line down to 320px phones */}
+              <p className="mt-8 whitespace-nowrap font-display text-[clamp(0.9rem,6.4vw-5px,1.5rem)] font-medium leading-tight text-gold-muted sm:text-[clamp(1.5rem,1.25rem+1vw,2rem)]">
+                {invitationCard.hosts}
+              </p>
               <p className="t-lead mx-auto mt-4 max-w-[38ch] text-balance text-ivory/75">{invitationCard.request}</p>
 
               <h2 className="t-names mt-10 text-gold-muted [text-shadow:0_1px_2px_rgba(0,0,0,0.35)]">
