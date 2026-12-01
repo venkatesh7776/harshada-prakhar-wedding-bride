@@ -1,0 +1,8 @@
+.env*
+.git
+node_modules
+.next
+docs
+qr-card
+public/images/couple/*.png
+public/images/475477986_*.jpg
